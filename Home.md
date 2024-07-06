@@ -1,0 +1,96 @@
+# DevOps Project: Hosting a Website Behind an NGINX Server
+## Overview
+This project involves containerizing a web application, deploying it to a virtual machine (VM) using a CI/CD pipeline, and setting up monitoring with Prometheus and Grafana. The domain name used is raro.solutions.
+
+## Technology Stack
+
+## Required Technologies
+* Docker: Containerization platform ([Documentation](https://docs.docker.com/))
+* Docker Compose: Multi-container orchestration for Docker ([Documentation](https://docs.docker.com/compose/))
+* Terraform: Infrastructure provisioning tool ([Documentation](https://www.terraform.io/))
+* GitHub Actions: CI/CD tool ([Documentation](https://docs.github.com/en/actions))
+* Prometheus: Monitoring tool ([Documentation](https://prometheus.io/))
+* Grafana: Monitoring tool ([Documentation](https://grafana.com/))
+
+## Project Setup
+
+### 1. Create a Local Development Directory:
+
+### Bash
+
+
+2. Initialize a Git Repository:
+### Bash
+
+
+
+# Part 1: Containerization
+## 1.1 Application Container
+
+### Bash
+
+
+### 1.1.1 Create a Sample Node.js Application
+### Directory Structure:
+
+### app/package.json:
+
+### json
+
+### app/server.js:
+
+### 1.1.2 Create a Dockerfile for the Application
+### app/Dockerfile:
+
+### Dockerfile
+
+## 1.2 NGINX Server Container
+### 1.2.1 Create NGINX Configuration
+
+### nginx/nginx.conf:
+### nginx
+
+### 1.2.2 Create a Dockerfile for NGINX
+### nginx/Dockerfile:
+
+### Dockerfile
+
+## 1.3 Multi-Container Orchestration (Docker Compose)
+### docker-compose.yml:
+
+### yaml
+
+
+### prometheus.yml:
+
+### yaml
+
+## Part 2: Infrastructure Provisioning with Terraform
+### 2.1 Install Terraform
+Download and install Terraform from the [official website](https://www.terraform.io/downloads.html).
+
+### 2.2 Write Terraform Configuration
+### terraform/main.tf:
+
+### 2.3 Initialize and Apply Terraform Configuration
+
+## Part 3: CI/CD Pipeline with GitHub Actions
+## 3.1 Create GitHub Actions Workflow
+# .github/workflows/deploy.yml:
+
+## Part 4: Final Touches
+## 4.1 Domain Name Configuration
+If using a domain name, configure your DNS records to point to the public IP of your VM obtained from the Terraform output.
+
+## 4.2 Testing and Monitoring
+1. Test your website:
+
+Open a browser and navigate to your domain name, mine was ( http://raro.solutions ) (or the public IP of your VM).
+
+2. Set up Grafana:
+
+Access Grafana at http://<VM_IP>:3001 and configure it to use Prometheus as a data source.
+
+3. Monitor your application:
+
+Use Grafana dashboards to visualize metrics from Prometheus.
