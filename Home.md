@@ -82,8 +82,10 @@ Download and install Terraform from the [official website](https://www.terraform
 ![Initialize and Apply Terraform Configuration](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/acc364e8-45f5-4c40-abe9-b09a929eda0f)
 
 ## Part 3: CI/CD Pipeline with GitHub Actions
-## 3.1 Create GitHub Actions Workflow
-# .github/workflows/deploy.yml:
+### 3.1 Create GitHub Actions Workflow
+
+### .github/workflows/deploy.yml:
+![githubworkflowsdeploy yml](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/1ba54460-8749-48a0-8af5-d7fb3fbd9be1)
 
 ## Part 4: Final Touches
 ## 4.1 Domain Name Configuration
