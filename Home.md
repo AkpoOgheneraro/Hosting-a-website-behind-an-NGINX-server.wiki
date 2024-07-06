@@ -17,6 +17,7 @@ This project involves containerizing a web application, deploying it to a virtua
 ### 1. Create a Local Development Directory:
 
 ### Bash
+![Create a Local Development Directory](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/06175a69-895a-4042-b53c-8be01146d9d5)
 
 
 2. Initialize a Git Repository:
