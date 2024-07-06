@@ -23,6 +23,8 @@ This project involves containerizing a web application, deploying it to a virtua
 2. Initialize a Git Repository:
 ### Bash
 
+![Initialize a Git Repository](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/5cc341f1-e7ae-4f0b-ab90-4d010286694d)
+
 
 
 # Part 1: Containerization
