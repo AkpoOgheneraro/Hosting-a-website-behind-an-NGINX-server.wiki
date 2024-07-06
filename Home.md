@@ -67,8 +67,8 @@ This project involves containerizing a web application, deploying it to a virtua
 
 
 ### prometheus.yml:
-
 ### yaml
+![prometheus yml](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/b08f7613-bd88-47ad-b7eb-e4d0ad0eda60)
 
 ## Part 2: Infrastructure Provisioning with Terraform
 ### 2.1 Install Terraform
