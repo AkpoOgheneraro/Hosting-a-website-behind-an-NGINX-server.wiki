@@ -76,6 +76,7 @@ Download and install Terraform from the [official website](https://www.terraform
 
 ### 2.2 Write Terraform Configuration
 ### terraform/main.tf:
+![terraformmain tf](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/c1d43697-dcca-40fe-990c-88db2094aa37)
 
 ### 2.3 Initialize and Apply Terraform Configuration
 
