@@ -44,6 +44,7 @@ This project involves containerizing a web application, deploying it to a virtua
 ### app/Dockerfile:
 
 ### Dockerfile
+![appDockerfile](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/325df46b-645e-46b8-b009-7c0524ab207c)
 
 ## 1.2 NGINX Server Container
 ### 1.2.1 Create NGINX Configuration
