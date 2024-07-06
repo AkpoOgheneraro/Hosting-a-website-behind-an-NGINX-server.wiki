@@ -26,7 +26,6 @@ This project involves containerizing a web application, deploying it to a virtua
 ![Initialize a Git Repository](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/5cc341f1-e7ae-4f0b-ab90-4d010286694d)
 
 
-
 # Part 1: Containerization
 ## 1.1 Application Container
 
@@ -37,9 +36,9 @@ This project involves containerizing a web application, deploying it to a virtua
 ### app/package.json:
 ![apppackage json11111](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/b094f212-9ce6-4a9a-bbaa-f101dffd7ba9)
 
-### json
 
 ### app/server.js:
+![appserver js123](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/fc72e4f4-f40f-47b5-a192-baf6a882473e)
 
 ### 1.1.2 Create a Dockerfile for the Application
 ### app/Dockerfile:
