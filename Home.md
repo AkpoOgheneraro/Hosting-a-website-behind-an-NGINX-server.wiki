@@ -35,6 +35,7 @@ This project involves containerizing a web application, deploying it to a virtua
 ![Directory Structure](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/1bf372ef-a644-4597-9c64-e0e80926e0fc)
 
 ### app/package.json:
+![apppackage json11111](https://github.com/AkpoOgheneraro/Hosting-a-website-behind-an-NGINX-server/assets/152994401/b094f212-9ce6-4a9a-bbaa-f101dffd7ba9)
 
 ### json
 
